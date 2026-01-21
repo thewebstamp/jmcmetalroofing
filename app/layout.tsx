@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     siteName: 'JMC Metal Roofing LLC',
     images: [
       {
-        url: '/images/hero-metal-roofing.jpg',
+        url: '/images/Installation.jpg',
         width: 1200,
         height: 630,
         alt: 'JMC Metal Roofing - Professional Metal Roof Installation',
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'JMC Metal Roofing LLC | Phoenix Metal Roofing Experts',
     description: 'Expert metal roofing installation and repair services in Phoenix, Arizona.',
-    images: ['/images/hero-metal-roofing.jpg'],
+    images: ['/images/Installation.jpg'],
     creator: '@jmcmetalroofing',
   },
   icons: {
